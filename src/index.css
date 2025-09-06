@@ -1,8 +1,17 @@
+/* /* 1️⃣ Tailwind base styles */
 @tailwind base;
+
+/* 2️⃣ Tailwind component styles */
 @tailwind components;
+
+/* 3️⃣ Tailwind utility classes */
 @tailwind utilities;
 
-/* optional global style */
-body {
-  @apply bg-gray-100 font-sans;
+/* 4️⃣ Optional custom global styles */
+html, body, #root {
+  height: 100%; /* Ensure full height for h-screen */
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background-color: #f0f0f0; /* Fallback background color */
 }

@@ -9,7 +9,7 @@ export default function PasswordPage() {
   const handleSubmit = (e) => {
     e.preventDefault();
     if (password === "Brington@123") {
-      navigate("/home"); // Navigate to Home page
+      navigate("/home");
     } else {
       setError("Incorrect password. Try again.");
     }
@@ -40,3 +40,4 @@ export default function PasswordPage() {
     </div>
   );
 }
+
